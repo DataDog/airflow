@@ -101,7 +101,13 @@
       "ws@>=8.0.0 <8.20.1": ">=8.20.1",
       "brace-expansion@>=5.0.0 <5.0.6": ">=5.0.6",
       "esbuild@>=0.17.0 <0.28.1": ">=0.28.1",
-      "esbuild@>=0.27.3 <0.28.1": ">=0.28.1"
+      "esbuild@>=0.27.3 <0.28.1": ">=0.28.1",
+      "@eslint/config-array@0.21.2>minimatch": "^11.0.13",
+      "@eslint/eslintrc@3.3.6>minimatch": "^11.0.13",
+      "@microsoft/api-extractor@7.57.2>minimatch": "^11.0.13",
+      "@vue/language-core@2.2.0>minimatch": "^11.0.13",
+      "glob@10.5.0>minimatch": "^11.0.13",
+      "test-exclude@7.0.2>minimatch": "^11.0.13"
     }
   }
 }
